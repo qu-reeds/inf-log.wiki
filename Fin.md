@@ -1,0 +1,1 @@
+- financial press is less prone to citing research, but does reference biotech/pharma
