@@ -1,0 +1,3 @@
+- Per-journal RSS feeds for phys.org
+- often no link to study (annoying)
+- can collect individual university press releases?
