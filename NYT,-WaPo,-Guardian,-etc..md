@@ -1,1 +1,1 @@
-- likely to hsve some coverage of science, possibly with journal references/links?
+- likely to have some coverage of science, possibly with journal references/links?
