@@ -81,3 +81,4 @@
 - [ ] https://theguardian.com/uk-news/2018/jan/30/uk-mass-digital-surveillance-regime-ruled-unlawful-appeal-ruling-snoopers-charter
 - [x] http://tech.newstatesman.com/guest-opinion/planetary-labour-market
 - [ ] https://techcrunch.com/2018/01/30/amazon-jpmorgan-and-berkshire-hathaway-to-build-their-own-healthcare-company/
+- [ ] http://fortune.com/2018/01/30/port-automation-robots-container-ships/
