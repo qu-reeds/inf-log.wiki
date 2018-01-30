@@ -100,3 +100,4 @@
 - [ ] https://techcrunch.com/2017/12/22/ubisoft-combines-ai-research-and-game-development-at-la-forge/
 - [x] https://www.cnbc.com/amp/2018/01/30/red-hat-buys-coreos-for-250-mililon.html
 - [ ] https://techcrunch.com/2018/01/30/andrew-ng-officially-launches-his-175m-ai-fund
+- [ ] http://www.sfchronicle.com/news/amp/SF-tourist-industry-struggles-to-explain-street-12534954.php
