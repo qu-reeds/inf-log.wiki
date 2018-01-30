@@ -80,3 +80,4 @@
 - [ ] https://thenextweb.com/artificial-intelligence/2018/01/30/programmers-use-tensorflow-ai-to-turn-any-webcam-into-microsoft-kinect/
 - [ ] https://theguardian.com/uk-news/2018/jan/30/uk-mass-digital-surveillance-regime-ruled-unlawful-appeal-ruling-snoopers-charter
 - [x] http://tech.newstatesman.com/guest-opinion/planetary-labour-market
+- [ ] https://techcrunch.com/2018/01/30/amazon-jpmorgan-and-berkshire-hathaway-to-build-their-own-healthcare-company/
