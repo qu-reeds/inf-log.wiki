@@ -29,6 +29,13 @@
 ## 22
 
 - [x] https://www.nytimes.com/2018/01/21/opinion/india-aadhaar-biometric-id.html
+- [x] https://www.ft.com/content/49e81ebe-cbc3-11e7-8536-d321d0d897a3
+- [ ] https://www.theverge.com/2017/11/1/16589246/machine-learning-data-science-dirty-data-kaggle-survey-2017
+- [ ] https://www.wired.com/story/solve-these-tough-data-problems-and-watch-job-offers-roll-in/
+- [ ] https://mashable.com/2017/07/28/16-year-old-ai-genius/
+- [ ] https://www.technologyreview.com/s/608288/ai-fight-club-could-help-save-us-from-a-future-of-super-smart-cyberattacks/
+- [ ] https://www.nytimes.com/2017/06/22/technology/homeland-security-artificial-intelligence-neural-network.html
+- [ ] https://www.nytimes.com/2017/05/24/upshot/angry-over-zillows-home-prices-a-prize-is-offered-for-improving-them.html
 
 ## 23
 
@@ -46,6 +53,10 @@
 
 ## 25
 
+- [x] http://www.e-flux.com/journal/77/76322/the-incomputable-and-instrumental-possibility/
+- [x] http://onlineopen.org/capital-thinks-too
+- [ ] https://www.nextplatform.com/2018/01/25/time-time-series-databases/
+- [x] https://thesocietypages.org/cyborgology/2018/01/25/fintech-aadhaar-and-identity-in-india/
 - [x] http://www.techuk.org/insights/news/item/12177-ethics-governance-are-key-issues-ai-enabled-world-uk-can-take-the-lead
 - [ ] https://www.project-syndicate.org/commentary/china-digital-age-innovation-by-kai-fu-lee-and-jonathan-woetzel-2017-12
 - [x] www.businessinsider.com/investors-arent-happy-with-theresa-may-davos-tech-speech-2018-1
@@ -69,14 +80,17 @@
 
 - [ ] http://www.spiegel.de/international/europe/french-president-macron-has-an-ambitious-foreign-policy-a-1189482.html
 - [ ] https://entitleblog.org/2017/03/09/the-boomerang-of-green-gentrification-an-interview-with-isabelle-anguelovski/
+- [ ] http://lithub.com/how-academics-survive-the-writing-grind-some-anecdotal-advice/
 
 ## 29
 
 - [ ] https://news.bitcoin.com/us-government-scientists-technically-bitcoin-is-a-fork-and-bitcoin-cash-is-the-original-blockchain/
 - [ ] https://www.wired.com/story/dont-make-ai-artificially-stupid-in-the-name-of-transparency/
+- [ ] https://www.hpcwire.com/2018/01/29/idc-view-inspur-leading-ai-infrastructure-development/
 
 ## 30
 
+- [ ] https://factordaily.com/machine-learning-alan-edelman-interview/
 - [ ] https://thenextweb.com/artificial-intelligence/2018/01/30/programmers-use-tensorflow-ai-to-turn-any-webcam-into-microsoft-kinect/
 - [ ] https://theguardian.com/uk-news/2018/jan/30/uk-mass-digital-surveillance-regime-ruled-unlawful-appeal-ruling-snoopers-charter
 - [x] http://tech.newstatesman.com/guest-opinion/planetary-labour-market
