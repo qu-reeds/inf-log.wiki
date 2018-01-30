@@ -68,6 +68,7 @@
 ## 28
 
 - [ ] http://www.spiegel.de/international/europe/french-president-macron-has-an-ambitious-foreign-policy-a-1189482.html
+- [ ] https://entitleblog.org/2017/03/09/the-boomerang-of-green-gentrification-an-interview-with-isabelle-anguelovski/
 
 ## 29
 
