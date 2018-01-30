@@ -99,3 +99,4 @@
 - [ ] https://www.theatlantic.com/technology/archive/2018/01/the-shallowness-of-google-translate/551570/
 - [ ] https://techcrunch.com/2017/12/22/ubisoft-combines-ai-research-and-game-development-at-la-forge/
 - [x] https://www.cnbc.com/amp/2018/01/30/red-hat-buys-coreos-for-250-mililon.html
+- [ ] https://techcrunch.com/2018/01/30/andrew-ng-officially-launches-his-175m-ai-fund
