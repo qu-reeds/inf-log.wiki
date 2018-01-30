@@ -82,3 +82,4 @@
 - [x] http://tech.newstatesman.com/guest-opinion/planetary-labour-market
 - [ ] https://techcrunch.com/2018/01/30/amazon-jpmorgan-and-berkshire-hathaway-to-build-their-own-healthcare-company/
 - [ ] http://fortune.com/2018/01/30/port-automation-robots-container-ships/
+- [ ] https://www.theatlantic.com/technology/archive/2018/01/the-shallowness-of-google-translate/551570/
