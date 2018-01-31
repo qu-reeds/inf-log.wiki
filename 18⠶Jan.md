@@ -101,3 +101,4 @@
 - [x] https://www.cnbc.com/amp/2018/01/30/red-hat-buys-coreos-for-250-mililon.html
 - [ ] https://techcrunch.com/2018/01/30/andrew-ng-officially-launches-his-175m-ai-fund
 - [ ] http://www.sfchronicle.com/news/amp/SF-tourist-industry-struggles-to-explain-street-12534954.php
+- [ ] https://www.theatlantic.com/technology/archive/2018/01/all-followers-are-fake-followers/551789/
