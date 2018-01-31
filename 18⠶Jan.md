@@ -107,3 +107,4 @@
 
 - [ ] https://www.acast.com/ft-tech-tonic/martinreesonsavingtheplanet
 - [ ] http://www.atimes.com/article/china-set-launch-new-supercomputer/
+- [ ] https://www.bloomberg.com/news/articles/2018-01-31/fujifilm-to-cut-10-000-jobs-at-fuji-xerox-amid-reorganization
