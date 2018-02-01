@@ -6,3 +6,5 @@
 - [ ] xlcatlin.com/fast-fast-forward/articles/artificial-intelligence-more-power-to-the-risk-manager
 - [x] https://www.ft.com/content/7d9867c8-d9c4-11e7-a039-c64b1c09b482
 - [ ] https://www.wired.com/story/amazon-artificial-intelligence-flywheel/
+- [ ] https://www.cnbc.com/2018/02/01/aws-earnings-q4-2017.html
+- [ ] https://venturebeat.com/2018/01/25/why-breaking-up-amazon-google-apple-and-facebook-could-save-capitalism/
