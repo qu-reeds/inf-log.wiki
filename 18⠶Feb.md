@@ -8,3 +8,4 @@
 - [ ] https://www.wired.com/story/amazon-artificial-intelligence-flywheel/
 - [ ] https://www.cnbc.com/2018/02/01/aws-earnings-q4-2017.html
 - [ ] https://venturebeat.com/2018/01/25/why-breaking-up-amazon-google-apple-and-facebook-could-save-capitalism/
+- [ ] https://www.theguardian.com/environment/2017/dec/11/tsunami-of-data-could-consume-fifth-global-electricity-by-2025
