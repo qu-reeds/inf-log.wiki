@@ -111,3 +111,4 @@
 - [ ] https://www.technologyreview.com/s/610005/every-study-we-could-find-on-what-automation-will-do-to-jobs-in-one-chart/
 - [ ] https://www.nytimes.com/2018/01/30/upshot/can-amazon-and-friends-handle-health-care-theres-reason-for-doubt.html
 - [ ] https://www.cnbc.com/2018/01/26/health-care-insurers-are-beefing-up-their-apps-to-make-you-like-them-more.html
+- [ ] https://www.techinasia.com/tencent-credit-launch
