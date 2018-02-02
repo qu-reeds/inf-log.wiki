@@ -15,3 +15,4 @@
 - [ ] https://www.hpcwire.com/2018/02/01/deep-learning-portends-sea-change-oil-gas-sector/
 - [ ] http://www.wired.co.uk/article/matt-hancock-app-dcms-iphone-android-privacy-data
 - [ ] https://www.theverge.com/platform/amp/2018/2/1/16959454/voynich-manuscript-mystery-ai-decoded-debunked
+- [ ] https://www.nytimes.com/2018/01/12/business/ai-investing-humans-dominating.html
