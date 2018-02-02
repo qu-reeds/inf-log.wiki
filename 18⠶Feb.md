@@ -17,3 +17,4 @@
 - [ ] https://www.theverge.com/platform/amp/2018/2/1/16959454/voynich-manuscript-mystery-ai-decoded-debunked
 - [ ] https://www.nytimes.com/2018/01/12/business/ai-investing-humans-dominating.html
 - [ ] https://www.forbes.com/sites/andreamorris/2018/02/01/robots-learn-to-move-like-humans-using-virtual-reality/
+- [ ] https://torontolife.com/tech/ai-superstars-google-facebook-apple-studied-guy/
