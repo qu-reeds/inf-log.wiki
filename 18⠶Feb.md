@@ -13,3 +13,4 @@
 ## 2
 
 - [ ] https://www.hpcwire.com/2018/02/01/deep-learning-portends-sea-change-oil-gas-sector/
+- [ ] http://www.wired.co.uk/article/matt-hancock-app-dcms-iphone-android-privacy-data
