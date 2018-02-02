@@ -2,10 +2,11 @@
 
 - [ ] https://www.washingtonpost.com/business/economy/white-house-seeks-72-percent-cut-to-clean-energy-research-underscoring-administrations-preference-for-fossil-fuelsv/2018/01/31/c2c69350-05f3-11e8-b48c-b07fea957bd5_story.html
 - [ ] https://www.ft.com/content/6a295184-0692-11e8-9650-9c0ad2d7c5b5
-- [ ] xlcatlin.com/fast-fast-forward/articles/the-unexpected-love-affair
-- [ ] xlcatlin.com/fast-fast-forward/articles/artificial-intelligence-more-power-to-the-risk-manager
+- [ ] http://xlcatlin.com/fast-fast-forward/articles/the-unexpected-love-affair
+- [ ] http://xlcatlin.com/fast-fast-forward/articles/artificial-intelligence-more-power-to-the-risk-manager
 - [x] https://www.ft.com/content/7d9867c8-d9c4-11e7-a039-c64b1c09b482
 - [ ] https://www.wired.com/story/amazon-artificial-intelligence-flywheel/
 - [ ] https://www.cnbc.com/2018/02/01/aws-earnings-q4-2017.html
 - [ ] https://venturebeat.com/2018/01/25/why-breaking-up-amazon-google-apple-and-facebook-could-save-capitalism/
 - [ ] https://www.theguardian.com/environment/2017/dec/11/tsunami-of-data-could-consume-fifth-global-electricity-by-2025
+- [ ] https://www.hpcwire.com/2018/02/01/deep-learning-portends-sea-change-oil-gas-sector/
