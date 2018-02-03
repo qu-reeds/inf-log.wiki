@@ -23,3 +23,4 @@
 
 - [ ] https://undark.org/article/book-review-sacks-river-of-consciousness/
 - [ ] https://www.theatlantic.com/technology/archive/2017/02/why-some-apps-use-fake-progress-bars/517233/
+- [ ] https://www.bloomberg.com/news/articles/2018-02-02/china-crypto-exodus-leads-to-cheap-clean-power-in-chilly-canada
