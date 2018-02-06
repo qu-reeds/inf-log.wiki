@@ -25,3 +25,7 @@
 - [ ] https://www.theatlantic.com/technology/archive/2017/02/why-some-apps-use-fake-progress-bars/517233/
 - [ ] https://www.bloomberg.com/news/articles/2018-02-02/china-crypto-exodus-leads-to-cheap-clean-power-in-chilly-canada
 - [ ] https://www.wired.com/story/its-time-for-a-serious-talk-about-the-science-of-tech-addiction/
+
+## 6
+
+- [x] https://ft.com/content/839c4d5c-0afb-11e8-8eb7-42f857ea9f09
