@@ -30,3 +30,7 @@
 
 - [x] https://ft.com/content/839c4d5c-0afb-11e8-8eb7-42f857ea9f09
 - [ ] https://www.bloomberg.com/news/articles/2018-02-06/inside-airbnb-s-battle-to-stay-private
+
+## 8
+
+- [ ] https://www.theregister.co.uk/2018/02/08/robot_copycat_learning/
