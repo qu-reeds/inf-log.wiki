@@ -34,3 +34,7 @@
 ## 8
 
 - [ ] https://www.theregister.co.uk/2018/02/08/robot_copycat_learning/
+
+## 9
+
+- [ ] http://www.cityam.com/280310/asia-key-britains-future-success-europe/
