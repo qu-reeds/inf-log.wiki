@@ -40,3 +40,4 @@
 - [ ] http://www.cityam.com/280310/asia-key-britains-future-success-europe/
 - [ ] https://blogs.scientificamerican.com/observations/why-the-disease-definition-of-addiction-does-far-more-harm-than-good/
 - [x] https://www.bloomberg.com/news/articles/2018-02-09/inside-the-abrupt-end-of-silicon-valley-s-biggest-trial
+- [x] https://thenewinquiry.com/artificial-advancements/
