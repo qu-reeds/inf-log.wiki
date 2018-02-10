@@ -45,3 +45,4 @@
 ## 10
 
 - [ ] http://www.wired.co.uk/article/uk-police-handheld-fingerprint-scanner-database-biometric-security
+- [ ] https://gizmodo.com/silicon-valley-needs-to-ban-forced-arbitration-agreemen-1822313732
