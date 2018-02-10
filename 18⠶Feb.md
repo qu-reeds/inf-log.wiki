@@ -46,3 +46,4 @@
 
 - [ ] http://www.wired.co.uk/article/uk-police-handheld-fingerprint-scanner-database-biometric-security
 - [ ] https://gizmodo.com/silicon-valley-needs-to-ban-forced-arbitration-agreemen-1822313732
+- [ ] https://aeon.co/essays/why-wont-biologists-say-that-animals-might-be-conscious
