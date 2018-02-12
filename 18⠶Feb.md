@@ -57,3 +57,4 @@
 
 - [ ] https://ft.com/content/84d27f6a-04bc-11e8-9650-9c0ad2d7c5b5
 - [ ] https://techcrunch.com/2018/02/12/ico-snafu/
+- [ ] http://www.datacenterknowledge.com/edge-computing/idea-data-centers-space-just-got-little-less-crazy
