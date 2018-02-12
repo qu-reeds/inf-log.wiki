@@ -59,3 +59,4 @@
 - [ ] https://techcrunch.com/2018/02/12/ico-snafu/
 - [ ] http://www.datacenterknowledge.com/edge-computing/idea-data-centers-space-just-got-little-less-crazy
 - [ ] https://www.theverge.com/platform/amp/2018/1/23/16907238/artificial-intelligence-surveillance-cameras-security
+- [ ] https://nypost.com/2017/02/05/inside-amazons-robot-run-supermarket-that-needs-just-3-human-workers/
