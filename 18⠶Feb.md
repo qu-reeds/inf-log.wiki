@@ -52,3 +52,7 @@
 
 - [ ] https://www.wsj.com/articles/wesurvived-spreadsheets-and-well-survive-ai-1501688765
 - [ ] https://theintercept.com/2018/02/08/stock-market-crash-jobs-report-wages/
+
+## 12
+
+- [ ] https://amp.ft.com/content/84d27f6a-04bc-11e8-9650-9c0ad2d7c5b5
