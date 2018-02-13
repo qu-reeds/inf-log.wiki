@@ -66,3 +66,4 @@
 
 - [ ] http://www.bbc.co.uk/programmes/b09r4c8f
 - [ ] https://qz.com/1198671/depression-warning-signs-pay-attention-to-the-words-they-use/
+- [ ] https://www.bloomberg.com/view/articles/2018-02-09/lessons-from-a-slow-motion-robot-takeover
