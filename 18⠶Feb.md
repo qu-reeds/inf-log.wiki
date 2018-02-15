@@ -71,3 +71,7 @@
 ## 14
 
 - [ ] https://qz.com/1198182/modi-government-pushes-for-artificial-intelligence-like-china-but-is-india-ready-for-it/
+
+## 15
+
+- [ ] https://amp.theguardian.com/commentisfree/2018/feb/14/resentment-robots-job-stealers-arlie-hochschild
