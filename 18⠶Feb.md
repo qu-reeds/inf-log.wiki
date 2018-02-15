@@ -74,4 +74,5 @@
 
 ## 15
 
-- [ ] https://amp.theguardian.com/commentisfree/2018/feb/14/resentment-robots-job-stealers-arlie-hochschild
+- [ ] https://theintercept.com/2018/02/14/julian-assange-wikileaks-election-clinton-trump/
+- [ ] https://theguardian.com/commentisfree/2018/feb/14/resentment-robots-job-stealers-arlie-hochschild
