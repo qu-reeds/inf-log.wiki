@@ -78,7 +78,19 @@
 - [ ] https://theguardian.com/commentisfree/2018/feb/14/resentment-robots-job-stealers-arlie-hochschild
 - [ ] http://www.wired.co.uk/article/fine-google-competition-eu-shivaun-adam-raff
 - [ ] https://www.quantamagazine.org/scant-evidence-of-power-laws-found-in-real-world-networks-20180215/
+- [ ] https://tankmagazine.com/issue-74/features/yuk-hui/
+
+## 16
+
+- [ ] https://www.economist.com/news/britain/21737052-innovative-online-service-hit-patients-upsetting-some-doctors-london-gp
+- [ ] https://www.bloomberg.com/news/articles/2018-02-15/silicon-valley-s-singularity-university-has-some-serious-reality-problems
+
+## 18
+
+- [ ] https://techcrunch.com/2018/02/18/fake-news-is-not-the-real-problem/
 
 ## 20
 
+- [ ] https://ft.com/content/df695f10-154d-11e8-9376-4a6390addb44
+- [ ] https://www.theverge.com/platform/amp/2018/1/23/16920062/hacking-nuclear-systems-cyberattack
 - [ ] https://www.uktech.news/news/investment-news/ai-startup-reinfer-gets-3-5m-to-develop-cognitive-automation-tech-20180219
