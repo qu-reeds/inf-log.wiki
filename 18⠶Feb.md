@@ -94,3 +94,7 @@
 - [ ] https://ft.com/content/df695f10-154d-11e8-9376-4a6390addb44
 - [ ] https://www.theverge.com/platform/amp/2018/1/23/16920062/hacking-nuclear-systems-cyberattack
 - [ ] https://www.uktech.news/news/investment-news/ai-startup-reinfer-gets-3-5m-to-develop-cognitive-automation-tech-20180219
+
+## 21
+
+- [ ] https://www.theverge.com/2018/2/21/17035552/sexual-assault-harassment-whisper-network-reporting-failure-marquis-boire
