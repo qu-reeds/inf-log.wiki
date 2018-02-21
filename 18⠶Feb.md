@@ -98,3 +98,4 @@
 ## 21
 
 - [ ] https://www.theverge.com/2018/2/21/17035552/sexual-assault-harassment-whisper-network-reporting-failure-marquis-boire
+- [ ] https://motherboard.vice.com/en_us/article/mb5p4y/youtube-david-hogg-parkland-shooting-conspiracy-theory
